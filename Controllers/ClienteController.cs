@@ -17,6 +17,7 @@ public class ClienteController : ControllerBase
         _context = context;
     }
 
+
     [HttpPost]
     public async Task<ActionResult<ClienteResponse>> Criar(ClienteRequest request)
     {
